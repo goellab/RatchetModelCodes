@@ -1,3 +1,5 @@
+%% The nullcline figure corresponding to $\alpha4$ and f
+
 clear all
 clc;
 
