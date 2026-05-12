@@ -1,3 +1,5 @@
+%% The nullcline figure corresponding to changes in $\alpha_1$ and $f$
+
 clear all
 clc;
 
