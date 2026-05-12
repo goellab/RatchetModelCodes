@@ -1,0 +1,30 @@
+param alpha2=8,gamma=1.25,alpha3=0.5,alpha4=3.5
+param pv=0.3,f=5,eps=5e-4,av=0.8
+param a1max=10
+#a1max=1,eps=5e-7,5e-4
+p'=-gamma*p+alpha1/(1+f*a^2)+(alpha2*p^2/(1+p^2))/(1+a^2)
+a'=-a+alpha4*p^2/(alpha3^2+p^2)
+alpha1'=eps*(a1max-alpha1)
+
+
+global 1 t-1050.001 {p=p+pv;a=a-av}
+global 1 t-1750.001 {p=p+pv;a=a-av}
+global 1 t-3550.001 {p=p+pv;a=a-av}
+global 1 t-4250.001 {p=p+pv;a=a-av}
+global 1 t-5900.001 {p=p+pv;a=a-av}
+global 1 t-7000.001 {p=p+pv;a=a-av}
+global 1 t-8000.001 {p=p+pv;a=a-av}
+global 1 t-8700.001 {p=p+pv;a=a-av}
+global 1 t-9500.001 {p=p+pv;a=a-av}
+
+aux tau=t/(0.19*24*30*12)
+
+init p=0.01,a=0.01,alpha1=0.1
+@ total=10000,dt=0.01,maxstor=10000001,bounds=1000001
+@ xlo=0,xhi=10000
+
+done
+
+# change the initial alpha1 to 0.05 and eps=5e-7 for the bistable picture
+
+

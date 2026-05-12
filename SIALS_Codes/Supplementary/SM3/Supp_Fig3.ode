@@ -1,0 +1,20 @@
+dp/dt=-gamma*p+(alpha1+alpha2*p^2/(1+p^2))/(1+a^2) 
+da/dt=-a+alpha4*p^2/(alpha3^2+p^2)
+
+par alpha1=0.025
+par alpha2=8
+par alpha3=0.5
+par alpha4=3.5
+par gamma=1.25
+par stim=0.3
+
+global 1 {t-30.0001} {alpha1=alpha1+stim}
+global 1 {t-30.5001} {alpha1=alpha1-stim}
+
+init p=0.01,a=0.01
+@ maxstor=100001,bound=400001,total=100,bell=0
+
+done
+
+
+# change stim to 0.26 to create the overlayed oscillatory trajectory

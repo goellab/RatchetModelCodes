@@ -1,0 +1,17 @@
+# Run the steady state solution
+# Run the bifurcation against primary parameter alpha1
+# Grab the LP point at alpha1=0.05194
+# Run the two Par with "f" as the secondary parameter
+
+
+param alp2=8,alp1=0.01,gam=1.25,alp3=0.5,f=5,alp4=3.5
+
+p'=-gam*p+alp1/(1+f*a^2)+(alp2*p^2/(1+p^2))/(1+a^2)
+a'=-a+alp4*p^2/(alp3^2+p^2)
+
+init p=0.01,a=0.01
+@ total=100,dt=0.01,Ds=0.02,maxstor=1000001,bounds=1000001
+
+done
+
+
