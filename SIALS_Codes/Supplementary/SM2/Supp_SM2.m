@@ -1,3 +1,5 @@
+%% Plot the relative closeness of the parameters of <24h, 24-48h, 48-72h with the base params, i.e., >72h.
+
 base_params = [0.041, 5.289, 0.911, 2.6, 1.623];
 closest_params3 = [0.038, 5.405, 0.989, 3.126, 1.596];
 closest_params2 = [0.047, 5.957, 0.892, 2.774, 1.696];
