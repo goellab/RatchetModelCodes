@@ -1,3 +1,5 @@
+%% shows delta change in $\alpha_1$ simulate the same flare like activity in "p"
+
 dp/dt=-gamma*p+(alpha1+alpha2*p^2/(1+p^2))/(1+a^2) 
 da/dt=-a+alpha4*p^2/(alpha3^2+p^2)
 
