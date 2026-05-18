@@ -1,0 +1,19 @@
+dp/dt=-gamma*p+(alpha1+alpha2*p^2/(1+p^2))/(1+a^2)
+da/dt=-a+alpha4*p^2/(alpha3^2+p^2)
+alpha2=alpha2min+((alpha2max-alpha2min)*t^2/(alpha2T^2 + t^2))
+
+par alpha1=0.025
+par alpha2min=1
+par alpha2max=50
+par alpha2T=20
+par alpha3=0.5
+par alpha4=7
+par gamma=1.25
+
+aux tau=0.19
+
+init p=0.01,a=0.01
+
+@ maxstor=100001, bound=400001, meth=cvode, total=100
+
+done
