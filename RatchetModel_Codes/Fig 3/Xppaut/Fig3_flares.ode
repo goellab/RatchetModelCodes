@@ -13,7 +13,7 @@ par gamma=1.25
 par pv=0.3
 par av=0
 
-aux tau=t/(0.15*24)
+aux tau=t/(0.19*24)
 
 set panelA {alpha2=8.0}
 set panelB {alpha1=0.3;av=0.8}
