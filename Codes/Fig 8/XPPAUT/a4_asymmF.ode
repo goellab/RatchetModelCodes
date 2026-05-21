@@ -1,0 +1,31 @@
+z=-gamma*p+(alpha1/(1+f*a^2))+(alpha2*p^2/(1+p^2))/(1+a^2)
+zg=gate*z
+p'=z
+a'=-a+alpha4*p^2/(alpha3^2+p^2)
+alpha4'=flag_pos*((a4max-alpha4)/tau1)+flag_neg*((a4base-alpha4)/tau2)
+
+aux zv=z
+aux Tam=t/(0.19*24)
+aux fp=flag_pos
+aux fn=flag_neg
+aux gt=gate
+
+par flag_pos=0,flag_neg=1,gate=0,pt1=0.08,pt2=0.3
+par gamma=1.25,alpha1=0.05
+par alpha2=8,alpha3=0.5,f=5
+par a4max=5,a4base=3.5
+par tau1=1,tau2=8
+
+global 1 t-479.0001 {p=p+pt2;gate=0}
+global 1 t-1280.0001 {p=p+pt1;gate=1}
+global 1 t-2240.0001 {p=p+pt1;gate=1}
+global 1 t-2590.0001 {p=p+pt2;gate=0}
+global 1 t-2879.0001 {p=p+pt1;gate=1}
+
+global 1 zg-1e-1 {flag_pos=1;flag_neg=0}
+global -1 zg-1e-1 {flag_pos=0;flag_neg=1}
+
+init p=0.07,a=0.07,alpha4=3.5
+
+@ bound=10000001,maxstor=10000001,dt=0.1,total=3200,bell=0
+done

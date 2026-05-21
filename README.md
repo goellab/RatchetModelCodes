@@ -37,11 +37,13 @@ Code for generating Figure 5 in the main text.
 - Language: MATLAB and C
 - Details:
     1. The file "lhs_50000BiFW.csv" contains parameter combinations that correspond to flare durations of <24h, 24-48h, 48-72h and >72h. The parameter sets in the file is used to create the         parallel-coordinates plot to visualise the matrix. The selected parameters are used to create the corresponding flares.
-    2. The LHS folder contains the method to construct the parameter arrays, and divide them into no-saddle and saddle groups.
-         a. Run the LHS.m file to generate all the .csv's, with different lengths
-         b. Run "gcc execute.c compute.c -lm -o execute" -- it will generate the execute.exe file
-         c. Run ./execute -- it will ask you to prompt the file you want to scan, and the name of the file you want to generate. Put both file names without "".
+    2. The LHS folder contains the method to construct the parameter arrays, and divide them into no-saddle and saddle groups.    
+         a. Run the LHS.m file to generate all the .csv's, with different lengths.    
+         b. Run "gcc execute.c compute.c -lm -o execute" -- it will generate the execute.exe file.    
+         c. Run ./execute -- it will ask you to prompt the file you want to scan (i.e. the LHS sets generated earlier in .csv), and the name of the file you want to generate (i.e. the saddle sets as .csv). Put both file names without " ".    
          d. Run the calculate_timewidth.m file to generate the final file with flare widths and parameters.
+
+    The files inside LHS folder, namely, "lhs_500.csv", "lhs_1000.csv", "lhs_5000.csv", "lhs_10000.csv", "lhs_50000.csv" and "lhs_100000.csv" are created by running the lhs_matlab.m file. The file "lhs_100SD.csv" is created by running the C files, as mentioned earlier. Finally, the "lhs_100SDTW.csv" file is created by running the calculate_timewidth.m file. The files inside the mainfolder, i.e. "lhs_50000Bi.csv" and "lhs_50000BiFW.csv", are chosen for further analysis.
 ---
 
 ### **Fig 6   
@@ -64,7 +66,7 @@ Code for generating Figure 7 in the main text.
 Code for generating Figure 8 in the main text.
 
 - Language: XPPAUT/MATLAB
-- Output: Produces the "p" and corresponding "$\alpha_4$" plots.
+- Output: Produces the $p$ and corresponding $\alpha_4$ plots.
 
 ---
 
@@ -72,7 +74,7 @@ Code for generating Figure 8 in the main text.
 Code for generating Figure 9 in the main text.
 
 - Language: MATLAB
-- Details: Figure 9A produces the nullcline figure for $\alpha_1$ and "f". Figure 9B produces the nullcline figure for "$\alpha_4" and "f".
+- Details: Figure 9A produces the nullcline figure for $\alpha_1$ and $f$. Figure 9B produces the nullcline figure for $\alpha_4$ and $f$.
 
 ---
 
@@ -80,7 +82,7 @@ Code for generating Figure 9 in the main text.
 Code for generating Figure 10 in the main text.
 
 - Language: XPPAUT and MATLAB
-- Details: Create the 12 month trajectories in "p", "$\alpha_4" and "f" with f12monthsF.ode, which is saved in f12m.dat. Correspondingly, the 3 month trajectories and 15 day trajectories    are created using f3months.ode and f15days.ode, and saved in f3m.dat and f15d.dat. 
+- Details: Create the 12 month trajectories in $p$, $\alpha_4$ and $f$ with f12monthsF.ode, which is saved in f12m.dat. Correspondingly, the 3 month trajectories and 15 day trajectories    are created using f3months.ode and f15days.ode, and saved in f3m.dat and f15d.dat. 
 
 ---
 
@@ -106,10 +108,10 @@ Code used for supplementary simulations and plots.
 - Details: Produces the relative-closeness plot for every parameter set, against the base parameter set (i.e. >72h)
 ### **SM3:
 - Language: XPPAUT
-- Details: Produces the "flares" using $\alpha_1$ stimulation; to mimic the same simulation using spike in "p"
+- Details: Produces the "flares" using $\alpha_1$ stimulation; to mimic the same simulation using spike in $p$
 ### **SM4:
 - Language: XPPAUT
-- Details: Produces the bifurcation figure of the modified model, of "p" against "$\alpha_2$"
+- Details: Produces the bifurcation figure of the modified model (that includes $f$), of $p$ against $\alpha_2$
 ### **SM5:
 - Language: XPPAUT and MATLAB
 - Details:
