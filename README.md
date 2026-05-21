@@ -1,4 +1,4 @@
-This repository contains XPPAUT and MATLAB codes for reproducing the figures in the main text and supplementary material of the manuscript:
+This repository contains XPPAUT, MATLAB and C codes for reproducing the figures in the main text and supplementary material of the manuscript:
 
 *“The Ratchet Model of Synovial Flares in Palindromic Rheumatism”*
 
