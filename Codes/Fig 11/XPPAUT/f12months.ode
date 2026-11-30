@@ -1,0 +1,32 @@
+z=-gamma*p+(alpha1/(1+f*a^2))+(alpha2*p^2/(1+p^2))/(1+a^2)
+zg=gate*z
+p'=z
+a'=-a+alpha4*p^2/(alpha3^2+p^2)
+alpha4'=flag_pos*((a4max-alpha4)/tau1)+flag_neg*((a4base-alpha4)/tau2)
+f'=if(f<=(1.1*fmin))then(0)else(if(alpha4>a4pth)then(eps1*(fmin-f))else(eps2*(fstd-f)))
+
+aux zv=-gamma*p+(alpha1/(1+f*a^2))+(alpha2*p^2/(1+p^2))/(1+a^2)
+aux Tam=t/(0.19*24)
+
+aux fp=flag_pos
+aux fn=flag_neg
+
+par flag_pos=0,flag_neg=1,gate=0
+par gamma=1.25,alpha1=0.05,alpha2=8,alpha3=0.5,pt=0.08
+par a4max=5,a4pth=4,a4base=3.5,tau1=1,tau2=8
+par eps1=7.5e-2,eps2=3e-3,fmin=1,fstd=5,pt2=0.3
+
+global 1 t-1641.6 {p=p+pt;gate=1}
+global 1 t-3283.6 {p=p+pt;gate=1}
+global 1 t-4925.4 {p=p+pt;gate=1}
+
+global 1 zg-1e-2 {flag_pos=1;flag_neg=0}
+global -1 zg-1e-2 {flag_pos=0;flag_neg=1}
+
+init p=0.02,a=0.03,alpha4=3.5,f=5
+
+@ bounds=10000001,maxstor=10000001,dt=0.1,total=6000,bell=0
+done
+
+
+#par eps1=5.5e-2,eps2=3e-3,fmin=1,fstd=5,pt2=0.3
