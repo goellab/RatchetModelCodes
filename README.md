@@ -47,8 +47,8 @@ Code for generating Figure 5 in the main text.
 ### **Fig 6   
 Code for generating Figure 6 in the main text.
 
-- Language: XPPAUT and MATLAB
-- Details: Create files "a1rise.dat" and "a1rise2.dat" with a1_.ode. The other ".dat" files (namely a1high_bif.dat, a1highbif2.dat, a1high_2bif.dat and a1lowbif.dat) are produced for reproducing the bifurcation figures. Use Fig6.m to plot.
+- Language: MATLAB
+- Details: We use makestrides.m to balance all classes, by doing local search. We create lhs_50000BiFW3.csv, from the original lhs_50000BiFW.csv. Now, we carry out the same procedure as before to keep only the bistable parameter sets, along with their flare duration, as mentioned earlier. The final file to be analysed to reproduce Fig 6., is LhsFPfindFW.csv.
 
 ---
 
@@ -80,17 +80,33 @@ Code for generating Figure 9 in the main text.
 Code for generating Figure 10 in the main text.
 
 - Language: XPPAUT and MATLAB
-- Details: Create the 12 month trajectories in $p$, $\alpha_4$ and $f$ with f12monthsF.ode, which is saved in f12m.dat. Correspondingly, the 3 month trajectories and 15 day trajectories    are created using f3months.ode and f15days.ode, and saved in f3m.dat and f15d.dat. 
-
+- Details: Creates the bifurcation diagram of $p$ against f.
 ---
 
 ### **Fig 11  
-Code for generating Figure 11 in the main text.
+Code for generating Figure 12 in the main text.
+
+- Language: XPPAUT and MATLAB
+- Details: The .dat files inside can be plotted to reproduce the figures. Additional MATLAB files are given in succession for readability.
+---
+
+
+
+### **Fig 12  
+Code for generating Figure 12 in the main text.
 
 - Language: MATLAB
-- Details: There are five files corresponding to inter flare intervals of 8 months, 6 months, 45 days, 30 days and 15 days (namely f8m.dat, f6m.dat, f3m.dat f45d.dat, f30d.dat and f15days.dat. Use Fig11a.m to visualise the average RMS decreasing curve. Use Fig11b.m to show the bifurcation in nullclines.
+- Details: There are five files corresponding to inter flare intervals of 8 months, 6 months, 45 days, 30 days and 15 days (namely f8m.dat, f6m.dat, f3m.dat f45d.dat, f30d.dat and f15days.dat. Use Fig12a.m to visualise the average RMS decreasing curve. Use Fig12b.m to show the bifurcation in nullclines.
 
 ---
+
+### **Fig 13  
+Code for generating Figure 13 in the main text.
+
+- Language: XPPAUT and MATLAB
+- Details: The .dat files inside can be plotted to reproduce the figures.
+---
+
 
 ### **Supplementary Figures**
 Code used for supplementary simulations and plots.
@@ -105,12 +121,15 @@ Code used for supplementary simulations and plots.
 - Language: MATLAB  
 - Details: Produces the relative-closeness plot for every parameter set, against the base parameter set (i.e. >72h)
 ### **SM3:
-- Language: XPPAUT
-- Details: Produces the "flares" using $\alpha_1$ stimulation; to mimic the same simulation using spike in $p$
+- Language: XPPAUT and MATLAB
+- Details: Produces the trajectories and bifurcation diagram of rising $\alpha_1$, from two different initial points.
 ### **SM4:
 - Language: XPPAUT
-- Details: Produces the bifurcation figure of the modified model (that includes $f$), of $p$ against $\alpha_2$
+- Details: Produces the "flares" using $\alpha_1$ stimulation; to mimic the same simulation using spike in $p$.
 ### **SM5:
+- Language: XPPAUT
+- Details: Produces the bifurcation figures of the modified model: of $p$ against $\alpha_2$ ; and also of $a$ against $f$.
+### **SM6:
 - Language: XPPAUT and MATLAB
 - Details:
   1. Create the "twoparamsa1f.dat" using bifurcation_a1f.ode file. The instructions are inside the file.
