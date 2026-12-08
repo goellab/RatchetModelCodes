@@ -29,9 +29,9 @@ text(2, 0.8, "$\textcircled{3}$", "FontSize", sz, "Interpreter", "latex")
 text(83, 0.75, "$\textcircled{4}$", "FontSize", sz, "Interpreter", "latex")
 text(235.5, 0.88, "$\textcircled{2}$", "FontSize", sz, "Interpreter", "latex")
 text(264.5, 0.68, "$\textcircled{1}$", "FontSize", sz, "Interpreter", "latex")
-t1=title("Panel 1");
-t1.Position(2)=1.02;
-t1.Position(1)= t1.Position(1)-15;
+%t1=title("Panel 1");
+%t1.Position(2)=1.02;
+%t1.Position(1)= t1.Position(1)-15;
 set(gca, fontsize=20) 
 lgd=legend("Patient 1");
 lgd.FontSize=15;
@@ -50,8 +50,8 @@ set(gcf, 'Position', [100 100 1600 450])
 plot(ts2, ys2(:,1), col, 'LineWidth', 2)
 ylabel("$p$", "Interpreter", "latex")
 xlim([0 152])
-t2=title("Panel 2A");
-t2.Position(2)=1.02;
+%t2=title("Panel 2A");
+%t2.Position(2)=1.02;
 text(16, 0.8, "$\textcircled{1}$", "FontSize", sz, "Interpreter", "latex")
 text(21.5, 0.8, "$\textcircled{3}$", "FontSize", sz, "Interpreter", "latex")
 text(38, 0.92, "$\textcircled{2}$", "FontSize", sz, "Interpreter", "latex")
@@ -82,8 +82,8 @@ text(132, 0.8, "$\textcircled{1}$", "FontSize", sz, "Interpreter", "latex")
 xlim([0 600])
 xticks([0 200 400 600])
 xticklabels([334 534 734 934])
-t3=title("Panel 2B");
-t3.Position(2)=1.02;
+%t3=title("Panel 2B");
+%t3.Position(2)=1.02;
 set(gca, fontsize=20)
 lgd=legend("Patient 2: part 2");
 lgd.FontSize=15;
